@@ -342,7 +342,7 @@ class Contactmatrix(object):
         """
         
         # Get the original chromint from the index
-        chromint_old = self.index.get_chromint()
+        chromint_old = utils.chromstr_to_chromint(self.index.chromstr)
 
         # Sort the genome
         self.genome.sort()
